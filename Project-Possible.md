@@ -49,4 +49,4 @@ This is where I will place all of the content for teaching basic development ski
     - Mac Addresses
     - IP Addresses
     - Dynamic Host Configuration Protocol (DHCP)
-    - Port Forwarding
+    - Ports & Port Forwarding
