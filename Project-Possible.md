@@ -6,43 +6,47 @@ This is where I will place all of the content for teaching basic development ski
     - Mac
     - Windows
     - Linux
-    - Best Practices
+    - Users & Permissions
+    - Drives
+    - File Systems
+    - Processes & Services
 - Working with Environments
     - The Terminal
-    - SSH Keys
+    - Secure Shell (SSH) Keys
     - Git & Github
-    - VS Code
+    - Visual Studio Code (VScode)
     - Secret Management
 - Working with Data
     - Cloud vs Static Files
     - Data Structures
     - Databases
-    - SQL
+    - Standard Querying Language (SQL)
     - Filters & Functions
 - Working with APIs
     - RESTful webservices
-    - Calling RESTful webservices
-    - SDKs
-    - ETL
+    - Interacting with RESTful webservices
+    - Software Development Kits (SDKs)
+    - Extract, Transform, Load (ETL)
 - Working with Languages
     - Bash
     - Python
     - Javascript
     - Typed Languages
+    - Linters & Formatters
 - Working with Code
-    - CLI programs
+    - Command Line Interface (CLI) programs
     - WebServers
     - Automation
-    - CI/CD
+    - Continuous Integration/ Continuous Delivery (CI/CD)
 - Working with Containers
-    - Docker
-    - VMs vs Containers
-    - Environment Vars
+    - Virtual Machines (VMs) vs Containers
+    - Docker & CGroups
+    - Environment Variables
     - Volumes
     - Images
     - Packages & Managers
 - Working with Networks
     - Mac Addresses
     - IP Addresses
-    - DHCP
+    - Dynamic Host Configuration Protocol (DHCP)
     - Port Forwarding
