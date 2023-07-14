@@ -22,11 +22,6 @@ This is where I will place all of the content for teaching basic development ski
     - Databases
     - Standard Querying Language (SQL)
     - Filters & Functions
-- Working with APIs
-    - RESTful webservices
-    - Interacting with RESTful webservices
-    - Software Development Kits (SDKs)
-    - Extract, Transform, Load (ETL)
 - Working with Languages
     - Bash
     - Python
@@ -34,10 +29,16 @@ This is where I will place all of the content for teaching basic development ski
     - Typed Languages
     - Linters & Formatters
 - Working with Code
-    - Command Line Interface (CLI) programs
+    - Command Line Interfaces (CLIs)
+    - Application Programming Interfaces (APIs)
+    - Software Development Kits (SDKs)
     - WebServers
     - Automation
     - Continuous Integration/ Continuous Delivery (CI/CD)
+- Working with APIs
+    - Representational State Transfer (REST) APIs
+    - Sending/Receiving Data via REST APIs
+    - Extract, Transform, Load (ETL)
 - Working with Containers
     - Virtual Machines (VMs) vs Containers
     - Docker & CGroups
@@ -49,4 +50,6 @@ This is where I will place all of the content for teaching basic development ski
     - Mac Addresses
     - IP Addresses
     - Dynamic Host Configuration Protocol (DHCP)
+    - Hypertext Transfer Protocol (HTTP)
+    - Certificates & Encryption
     - Ports & Port Forwarding
