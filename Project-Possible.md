@@ -12,7 +12,7 @@ This is where I will place all of the content for teaching basic development ski
     - Processes & Services
 - Working with Environments
     - The Terminal
-    - Secure Shell (SSH) Keys
+    - Secure Shell (SSH)
     - Secure Copy (SCP)
     - Git & Github
     - Visual Studio Code (VScode)
