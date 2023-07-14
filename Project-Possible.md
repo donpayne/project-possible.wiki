@@ -45,7 +45,7 @@ This is where I will place all of the content for teaching basic development ski
     - Environment Variables
     - Volumes
     - Images
-    - Packages & Managers
+    - Packages & Package Managers
 - Working with Networks
     - Mac Addresses
     - IP Addresses
