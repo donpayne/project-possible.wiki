@@ -13,6 +13,7 @@ This is where I will place all of the content for teaching basic development ski
 - Working with Environments
     - The Terminal
     - Secure Shell (SSH) Keys
+    - Secure Copy (SCP)
     - Git & Github
     - Visual Studio Code (VScode)
     - Secret Management
