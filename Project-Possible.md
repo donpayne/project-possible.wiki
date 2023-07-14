@@ -34,8 +34,8 @@ This is where I will place all of the content for teaching basic development ski
     - Application Programming Interfaces (APIs)
     - Software Development Kits (SDKs)
     - WebServers
-    - Automation
-    - Continuous Integration/ Continuous Delivery (CI/CD)
+    - Automation Tools
+    - Continuous Integration/Continuous Delivery (CI/CD)
 - Working with APIs
     - Representational State Transfer (REST) APIs
     - Sending/Receiving Data via REST APIs
