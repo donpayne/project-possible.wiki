@@ -48,7 +48,7 @@ This is where I will place all of the content for teaching basic development ski
     - Docker & CGroups
     - Environment Variables
     - Volumes
-    - Images
+    - Images & Registries
     - Packages & Package Managers
 - Working with Networks
     - Mac Addresses
