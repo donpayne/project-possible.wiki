@@ -6,6 +6,7 @@ This is where I will place all of the content for teaching basic development ski
     - Windows
     - Mac
     - Linux
+    - Formatting
     - Users & Permissions
     - Drives
     - File Systems
