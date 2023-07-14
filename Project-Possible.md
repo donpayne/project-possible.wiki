@@ -40,6 +40,9 @@ This is where I will place all of the content for teaching basic development ski
     - Representational State Transfer (REST) APIs
     - Sending/Receiving Data via REST APIs
     - Extract, Transform, Load (ETL)
+    - Extensible Markup Language (XML)
+    - Javascript Object Notation (JSON)
+    - Yet Another Markup Language (YAML)
 - Working with Containers
     - Virtual Machines (VMs) vs Containers
     - Docker & CGroups
