@@ -3,8 +3,8 @@ This is where I will place all of the content for teaching basic development ski
 
 # Syllabus
 - Working with Operating Systems
-    - Mac
     - Windows
+    - Mac
     - Linux
     - Users & Permissions
     - Drives
