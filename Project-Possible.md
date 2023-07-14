@@ -11,7 +11,7 @@ This is where I will place all of the content for teaching basic development ski
     - File Systems
     - Processes & Services
 - Working with Environments
-    - The Terminal
+    - Terminals
     - Secure Shell (SSH)
     - Secure Copy (SCP)
     - Git & Github
