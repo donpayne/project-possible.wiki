@@ -17,7 +17,7 @@ This is where I will place all of the content for teaching basic development ski
     - Visual Studio Code (VScode)
     - Secret Management
 - Working with Data
-    - Cloud vs Static Files
+    - Cloud vs Local Files
     - Data Structures
     - Databases
     - Standard Querying Language (SQL)
