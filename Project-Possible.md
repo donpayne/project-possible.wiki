@@ -1,1 +1,1 @@
-fdas
+This is where I will place all of the content for teaching basic development skills.  Please see the site directory links -->
