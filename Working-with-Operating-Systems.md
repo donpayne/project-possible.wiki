@@ -8,7 +8,7 @@ Linux Tutorials
 * [Linux File System/Structure Explained!](https://www.youtube.com/watch?v=HbgzrKJvDRw)
 * [Linux Directories Explained in 100 Seconds](https://www.youtube.com/watch?v=42iQKuQodW4)
 
-Bash - MacOS or Linux (Windows is a bit different)
+Bash - MacOS/Linux (Windows is a bit different)
 * [Beginner's Guide to the Bash Terminal](https://www.youtube.com/watch?v=oxuRxtrO2Ag)
 * [Bash Basics Part 1 of 8 | Access and Navigation](https://www.youtube.com/watch?v=eH8Z9zeywq0&list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r&index=1&pp=iAQB)
 * [Bash Basics Part 2 of 8 | Creating & Editing Text FIles](https://www.youtube.com/watch?v=CaJYuRgRQxg&list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r&index=2)
