@@ -48,7 +48,6 @@ DEC | OCT | HEX | BIN | Symbol | HTML Number | HTML Name | Description
 ## ASCII control characters (character code 0-31)
 The first 32 characters in the ASCII-table are unprintable control codes and are used to control peripherals such as printers. 
 
-
 DEC | OCT | HEX | BIN | Symbol | HTML Number | HTML Name | Description
 -- | -- | -- | -- | -- | -- | -- | --
 0 | 000 | 00 | 00000000 | NUL | &#00; |   | Null character
@@ -86,7 +85,6 @@ DEC | OCT | HEX | BIN | Symbol | HTML Number | HTML Name | Description
 
 ## ASCII printable characters (character code 32-127)
 Codes 32-127 are common for all the different variations of the ASCII table, they are called printable characters, represent letters, digits, punctuation marks, and a few miscellaneous symbols. You will find almost every character on your keyboard. Character 127 represents the command DEL. 
-
 
 DEC | OCT | HEX | BIN | Symbol | HTML Number | HTML Name | Description
 -- | -- | -- | -- | -- | -- | -- | --
@@ -187,11 +185,8 @@ DEC | OCT | HEX | BIN | Symbol | HTML Number | HTML Name | Description
 126 | 176 | 7E | 01111110 | ~ | &#126; | &tilde; | Equivalency sign - tilde
 127 | 177 | 7F | 01111111 | DEL | &#127; |   | Delete
 
-## 
-The extended ASCII codes (character code 128-255)
+## The extended ASCII codes (character code 128-255)
 There are several different variations of the 8-bit ASCII table. The table below is according to Windows-1252 (CP-1252) which is a superset of ISO 8859-1, also called ISO Latin-1, in terms of printable characters, but differs from the IANA's ISO-8859-1 by using displayable characters rather than control characters in the 128 to 159 range. Characters that differ from ISO-8859-1 is marked by light blue color.
-
-
 
 DEC | OCT | HEX | BIN | Symbol | HTML Number | HTML Name | Description
 -- | -- | -- | -- | -- | -- | -- | --
