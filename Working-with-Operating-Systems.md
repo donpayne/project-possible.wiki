@@ -70,6 +70,7 @@ BeOS - developed by Be Incorporated in 1990 as a media operating system that was
 [Tru64](http://h30097.www3.hp.com/) - a proprietary flavor of UNIX offered by Hewlett-Packard for the 64-bit Alpha processor. It is unusual among Unix-like operating systems in that it is built on the Mach kernel, which is also used in Mac OS X. Tru64 was originally developed by Digital Equipment Corporation (DEC) and called Digital UNIX.
 
 ## What is a File System?
+
 [https://www.lifewire.com/what-is-a-file-system-2625880](https://www.lifewire.com/what-is-a-file-system-2625880)
 
 Computers use particular kinds of file systems to store and organize data on media, such as a [hard drive](https://www.lifewire.com/what-is-a-hard-disk-drive-2618152) or [flash drive](https://www.lifewire.com/what-is-a-flash-drive-2625794), or the CDs, DVDs, and BDs in an [optical drive](https://www.lifewire.com/what-is-an-optical-disc-drive-2618157).
@@ -78,7 +79,7 @@ A file system can be thought of as an index or database containing the physical 
 
 Any place that a computer or other electronic device stores data employs some type of file system. This includes your Windows computer, your Mac, your smartphone, your bank's ATM—even the computer in your car!
 
-### Windows File Systems
+Windows File Systems
 
 The Microsoft Windows [operating systems](https://www.lifewire.com/operating-systems-2625912) have always supported various versions of the [FAT](https://www.lifewire.com/what-is-file-allocation-table-fat-2625877) file system. FAT stands for File Allocation Table, a term that describes what it does: maintains a table of each file's space allocation.
 
@@ -90,7 +91,7 @@ ReFS (Resilient File System) is a newer file system for Windows 11, 10, and 8 th
 
 A file system is set up on a drive during a [format](https://www.lifewire.com/what-does-it-mean-to-format-something-2625882). See [How to Format a Hard Drive](https://www.lifewire.com/how-to-format-a-hard-drive-2626077) for more information.
 
-### More About File Systems
+More About File Systems
 
 Files on a storage device are kept in [sectors](https://www.lifewire.com/what-is-a-sector-2626003). Sectors marked as unused can store data, typically in groups of sectors called blocks. It's the file system that identifies the size and position of the files, as well as which sectors are ready to be used.
 
@@ -105,6 +106,7 @@ Sometimes, the term "file system" is used in the context of [partitions](https:/
 Most applications you come into contact with require a file system in order to work, so every partition should have one. Also, programs are file system-dependant, meaning you can't use a program on Windows if it was built for use in macOS.
 
 ## CPU Definition
+
 A central processing unit (CPU) is a type of processor that serves as the main logic and control unit of a computer.
 
 A processor, also referred to as a microprocessor in the case of a highly integrated semiconductor device, is a device or system that performs logic operations. These terms and CPU are often used interchangeably.
@@ -180,6 +182,7 @@ Examples of storage devices include [hard disk drives](http://www.linfo.org/hdd.
 There is a close relationship between storage and memory. This is because data frequently moves back and forth between the two at high speed when a computer is in operation. The relationship is particularly intimate in the case of [virtual memory](http://www.linfo.org/virtual.html), which is the use of space on a HDD to simulate additional RAM by transferring data that is not immediately needed to the HDD and then copying it back into memory when it is needed again.
 
 ## Hard Disk Drive Definition
+
 A hard disk drive (HDD) is a type of electromagnetic data storage device that features an outstanding combination of high capacity, high speed, high reliability, small size and low cost. Thus HDDs serve as the main storage device on most computers as well as for a growing number of other products, including video surveillance equipment, scientific instrumentation, cameras, set top boxes for televisions, satellite TV receivers and portable music players (such as Apple's iPod).
 
 Storage in a computer context refers to devices or media that can retain data for relatively long periods of time, for example, years or even decades. This contrasts with memory, whose contents can be accessed (i.e., read and written to) at extremely high speeds but which are retained only temporarily (i.e., while in use or only as long as the power supply remains on).
@@ -210,4 +213,16 @@ However, because the cost on a per-bit basis is still far higher for flash memor
 
 HDDs acquired the hard in their name from the fact that the magnetically coated [platters](http://www.linfo.org/platter.html) inside of them are rigid, in contrast to the very flexible nature of the first floppy disks.
 
-## 
+## Command Line Definition
+
+A command line is the space to the right of the command prompt on an all-text display mode on a computer monitor (usually a CRT or LCD panel) in which a user enters commands and data. It provides a means of communication between a user and a computer that is based solely on textual input and output.
+
+An all-text display mode, also referred to as a command line interface (CLI), can be provided by both a console and a terminal window. A console is a display mode for which the entire monitor screen shows only text and no images (including icons, pull-down menus and frames around the text). A terminal window is a text-only window that emulates a console and that can be opened in a GUI (graphical user interface) display mode.
+
+A command is an instruction given by a human to tell a computer to do something. Commands are generally issued by typing them in at the command line and then pressing the ENTER key, which passes them to the shell. A shell, also referred to as a command interpreter, is a program that reads commands that are typed on a keyboard and then executes (i.e., runs) them.
+
+A command prompt, also referred to as a prompt or a shell prompt, is a short, automatically generated text message at the beginning of the command line that serves to (1) inform a user that the system is ready for the next command, data element or other input and (2) help the user plan and execute subsequent operations. When using the bash shell, which is the default shell on Linux, the command prompt by default contains the name of the user, the name of the computer and the name of the current directory (i.e., the directory in which the user is currently working). For example, the command prompt for a user named andrew who is currently working in a directory named work on a computer named localhost would look like [andrew@localhost work]$.
+
+The terms command line, command prompt and shell prompt are often used synonymously, particularly when instructions regarding [commands](http://www.linfo.org/command.html) are being provided. For example, part of an instruction for performing some task might say: "Enter the following at the command line," "Enter the following at the command prompt," or "Enter the following at a shell prompt."
+
+When using a GUI on a Unix-like operating system, there are two ways to obtain a command line or a CLI. One is to open a terminal window, which can be accomplished by clicking on the appropriate icon or menu item with the mouse cursor. The other is to switch out of the GUI to a [console](http://www.linfo.org/console.html), which can be accomplished without closing any currently open programs on Linux by pressing the CTRL, ALT and F1 keys simultaneously. After completing any desired command line operations, the [GUI](http://www.linfo.org/gui.html) can be restored by pressing the ALT and F7 keys simultaneously.
