@@ -3,6 +3,8 @@
 * [Computer Basics: Inside a Computer](https://www.youtube.com/watch?v=HB4I2CgkcCo)
 * [Computer Basics: Buttons and Ports on a Computer](https://www.youtube.com/watch?v=yq9qzw8p7FI)
 * [Computer Basics: What Is the Cloud? ](https://www.youtube.com/watch?v=4OO77HFcCUs)
+* [How do hard drives work?](https://www.youtube.com/watch?v=wteUW2sL7bc)
+* [How Does Blu-ray Work?](https://www.youtube.com/watch?v=H-jxTzFrnpg)
 
 ## CPU Definition
 
