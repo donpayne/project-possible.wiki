@@ -1,10 +1,6 @@
-# Binary
-
-
-
-# Decimal
-
-
+# Binary Tutorials
+* [Binary - The SIMPLEST explanation of Counting and Converting Binary numbers](https://www.youtube.com/watch?v=RrJXLdv1i74)
+* [Binary Numbers and Base Systems as Fast as Possible](https://www.youtube.com/watch?v=LpuPe81bc2w)
 
 # ASCII
 ## ASCII control characters (character code 0-31)
