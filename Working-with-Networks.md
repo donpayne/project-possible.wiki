@@ -7,3 +7,4 @@
 * [IPv6 Addresses Explained](https://www.youtube.com/watch?v=irhS0ASkvy8)
 * [MAC Addresses Explained](https://www.youtube.com/watch?v=N7dM_kD28dM)
 * [Wireless Networking Explained](https://www.youtube.com/watch?v=Uz-RTurph3c)
+* [DHCP Explained](https://www.youtube.com/watch?v=S43CFcpOZSI)
