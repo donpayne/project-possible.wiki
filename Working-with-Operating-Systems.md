@@ -20,7 +20,8 @@ Bash - MacOS/Linux (Windows is a bit different)
 * [ Bash Basics Part 8 of 8 | Bash Scripting ](https://www.youtube.com/watch?v=57sp8Y0GL40&list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r&index=8)
 
 ## What is a File System?
-- [https://www.lifewire.com/what-is-a-file-system-2625880](https://www.lifewire.com/what-is-a-file-system-2625880)
+[https://www.lifewire.com/what-is-a-file-system-2625880](https://www.lifewire.com/what-is-a-file-system-2625880)
+
 Computers use particular kinds of file systems to store and organize data on media, such as a [hard drive](https://www.lifewire.com/what-is-a-hard-disk-drive-2618152) or [flash drive](https://www.lifewire.com/what-is-a-flash-drive-2625794), or the CDs, DVDs, and BDs in an [optical drive](https://www.lifewire.com/what-is-an-optical-disc-drive-2618157).
 
 A file system can be thought of as an index or database containing the physical location of every piece of data on the device. The data is usually organized in folders called directories, which can contain other folders and files.
