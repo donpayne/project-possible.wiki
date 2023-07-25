@@ -9,7 +9,7 @@
 # ASCII
 ## ASCII control characters (character code 0-31)
 The first 32 characters in the ASCII-table are unprintable control codes and are used to control peripherals such as printers. 
-`
+
 DEC | OCT | HEX | BIN | Symbol | HTML Number | HTML Name | Description
 -- | -- | -- | -- | -- | -- | -- | --
 0 | 000 | 00 | 00000000 | NUL | &#00; |   | Null character
@@ -44,4 +44,3 @@ DEC | OCT | HEX | BIN | Symbol | HTML Number | HTML Name | Description
 29 | 035 | 1D | 00011101 | GS | &#29; |   | Group Separator
 30 | 036 | 1E | 00011110 | RS | &#30; |   | Record Separator
 31 | 037 | 1F | 00011111 | US | &#31; |   | Unit Separator
-`
