@@ -1,3 +1,9 @@
+## Tutorials
+* [Computer Science Basics: Hardware and Software ](https://www.youtube.com/watch?v=vG_qmtdBPTU)
+* [Computer Basics: Inside a Computer](https://www.youtube.com/watch?v=HB4I2CgkcCo)
+* [Computer Basics: Buttons and Ports on a Computer](https://www.youtube.com/watch?v=yq9qzw8p7FI)
+* [Computer Basics: What Is the Cloud? ](https://www.youtube.com/watch?v=4OO77HFcCUs)
+
 ## CPU Definition
 
 A central processing unit (CPU) is a type of processor that serves as the main logic and control unit of a computer.
