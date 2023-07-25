@@ -10,7 +10,8 @@ We will start out with basic functions of a computer and gradually show how to s
 - [Working with Hardware](https://github.com/donpayne/project-possible/wiki/Working-with-Hardware)
     - Central Processing Unit (CPU)
     - Random Access Memory (RAM)
-    - Hard Disk Drives (HDDs) & Solid State Drives (SSDs)
+    - Hard Disk Drives (HDDs)
+    - Solid State Drives (SSDs)
 - [Working with Operating Systems](https://github.com/donpayne/project-possible/wiki/Working-with-Operating-Systems)
     - Windows
     - Mac
