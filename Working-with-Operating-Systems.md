@@ -4,6 +4,7 @@ Windows 11 Tutorials
 * [Windows 11 Full Tutorial - A 2 Hour Course to Learn and Master Windows 11 ](https://www.youtube.com/watch?v=UKn-r3X2CLk)
 
 MacOS Tutorials
+* [Mac Tutorial for Beginners - Switching from Windows to macOS](https://www.youtube.com/watch?v=67keaaWOKzE)
 * [NEW TO MAC? Mac Tutorial for Beginners Part I 2023](https://www.youtube.com/watch?v=egK5BKEn87c)
 
 Linux Tutorials
