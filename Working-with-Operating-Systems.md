@@ -5,6 +5,7 @@ Windows 11 Tutorials
 
 MacOS Tutorials
 * [Mac Tutorial for Beginners - Switching from Windows to macOS](https://www.youtube.com/watch?v=67keaaWOKzE)
+* [New to Mac 2023 - Ventura Edition](https://www.youtube.com/watch?v=lNUs8Mpie88)
 * [NEW TO MAC? Mac Tutorial for Beginners Part I 2023](https://www.youtube.com/watch?v=egK5BKEn87c)
 
 Linux Tutorials
