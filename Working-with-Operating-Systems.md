@@ -139,7 +139,9 @@ Reinstall MacOS
 ![IMG_1222](https://github.com/donpayne/project-possible/assets/8481776/a2eb25f9-f9e2-47fe-a432-011d4fef6d67)
 ![IMG_1223](https://github.com/donpayne/project-possible/assets/8481776/18b3649e-0bab-4c31-991b-794938b26ccb)
 ![IMG_1224](https://github.com/donpayne/project-possible/assets/8481776/e01b8495-c872-497b-88fc-75f5c20f5a6c)
+I skipped this part, but you do need to create an Apple ID later
 ![IMG_1225](https://github.com/donpayne/project-possible/assets/8481776/52de4137-076a-4f77-b23e-48ad199ef66d)
+Agree to the MacOS software agreement
 ![IMG_1226](https://github.com/donpayne/project-possible/assets/8481776/fd699c2a-4f1f-4ac1-a43b-5dcbc4655eae)
 Create an account by entering your name and a password
 ![IMG_1227](https://github.com/donpayne/project-possible/assets/8481776/3203da72-4775-4ab1-aab8-1b70df3f8f19)
