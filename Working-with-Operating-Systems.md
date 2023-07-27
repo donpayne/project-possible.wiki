@@ -112,7 +112,7 @@ Shutdown the computer
 ![IMG_1199](https://github.com/donpayne/project-possible/assets/8481776/d79a9704-d686-4b8c-b98f-8fc767559420)
 Hold the command and R buttons
 ![IMG_1200](https://github.com/donpayne/project-possible/assets/8481776/b17b9450-e548-4200-a500-c5f57aa8c6f8)
-Power up the computer
+Power up the computer and login
 ![IMG_1201](https://github.com/donpayne/project-possible/assets/8481776/6f18f999-505d-4dac-8876-ae70f7cb2b9e)
 ![IMG_1202](https://github.com/donpayne/project-possible/assets/8481776/e2fe3cfd-75da-4dc3-aeaa-3cfb0a5f091c)
 ![IMG_1203](https://github.com/donpayne/project-possible/assets/8481776/2919c861-df5f-49a9-a50e-0828eb5fab59)
