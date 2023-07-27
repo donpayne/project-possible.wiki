@@ -141,6 +141,8 @@ Reinstall MacOS
 ![IMG_1224](https://github.com/donpayne/project-possible/assets/8481776/e01b8495-c872-497b-88fc-75f5c20f5a6c)
 ![IMG_1225](https://github.com/donpayne/project-possible/assets/8481776/52de4137-076a-4f77-b23e-48ad199ef66d)
 ![IMG_1226](https://github.com/donpayne/project-possible/assets/8481776/fd699c2a-4f1f-4ac1-a43b-5dcbc4655eae)
+Create an account by entering your name and a password
 ![IMG_1227](https://github.com/donpayne/project-possible/assets/8481776/3203da72-4775-4ab1-aab8-1b70df3f8f19)
+Check the box and enable Location Services
 ![IMG_1228](https://github.com/donpayne/project-possible/assets/8481776/dd378c8e-a924-48dc-b03a-94ae50fe0380)
 
