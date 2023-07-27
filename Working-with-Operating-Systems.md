@@ -125,7 +125,6 @@ Erase the MacIntosh HD
 ![IMG_1208](https://github.com/donpayne/project-possible/assets/8481776/f127e838-3f6d-4f6e-be1d-bcedd6bc1b75)
 ![IMG_1209](https://github.com/donpayne/project-possible/assets/8481776/a19363f1-49a4-4159-be76-0c2164209655)
 ![IMG_1210](https://github.com/donpayne/project-possible/assets/8481776/565908ee-4a0d-4030-a396-189ff0e32af1)
-![IMG_1211](https://github.com/donpayne/project-possible/assets/8481776/58d69f0f-e165-49bf-8a48-551d249d1949)
 ![IMG_1212](https://github.com/donpayne/project-possible/assets/8481776/c9dee584-19f8-490a-89ae-51f6d886c368)
 ![IMG_1213](https://github.com/donpayne/project-possible/assets/8481776/6b6fff52-6992-4689-97f2-d7aa6232d3c9)
 ![IMG_1214](https://github.com/donpayne/project-possible/assets/8481776/7502cc6d-8061-40e9-83ae-cb5d8813fe0f)
