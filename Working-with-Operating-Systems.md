@@ -128,6 +128,7 @@ Erase the MacIntosh HD
 ![IMG_1212](https://github.com/donpayne/project-possible/assets/8481776/c9dee584-19f8-490a-89ae-51f6d886c368)
 ![IMG_1213](https://github.com/donpayne/project-possible/assets/8481776/6b6fff52-6992-4689-97f2-d7aa6232d3c9)
 ![IMG_1214](https://github.com/donpayne/project-possible/assets/8481776/7502cc6d-8061-40e9-83ae-cb5d8813fe0f)
+Reinstall MacOS
 ![IMG_1215](https://github.com/donpayne/project-possible/assets/8481776/a1928ef3-cc21-41c0-8812-b7cee9f47529)
 ![IMG_1216](https://github.com/donpayne/project-possible/assets/8481776/b5fb90b6-ae5d-4b95-aed8-e2083c5b63ed)
 ![IMG_1217](https://github.com/donpayne/project-possible/assets/8481776/272e10c8-7296-4cfa-b6b6-9797d2b599ff)
