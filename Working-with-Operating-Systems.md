@@ -106,3 +106,36 @@ Some operating systems other than Windows also take advantage of FAT and NTFS, b
 Sometimes, the term "file system" is used in the context of [partitions](https://www.lifewire.com/what-is-a-partition-2625958). For example, saying "there are two file systems on my hard drive" doesn't mean that the drive is split between NTFS and FAT, but that there are two separate partitions that use the same physical disk.
 
 Most applications you come into contact with require a file system in order to work, so every partition should have one. Also, programs are file system-dependant, meaning you can't use a program on Windows if it was built for use in macOS.
+
+## Reinstalling MacOS on Macbook Pro
+![IMG_1199](https://github.com/donpayne/project-possible/assets/8481776/d79a9704-d686-4b8c-b98f-8fc767559420)
+![IMG_1200](https://github.com/donpayne/project-possible/assets/8481776/b17b9450-e548-4200-a500-c5f57aa8c6f8)
+![IMG_1201](https://github.com/donpayne/project-possible/assets/8481776/6f18f999-505d-4dac-8876-ae70f7cb2b9e)
+![IMG_1202](https://github.com/donpayne/project-possible/assets/8481776/e2fe3cfd-75da-4dc3-aeaa-3cfb0a5f091c)
+![IMG_1203](https://github.com/donpayne/project-possible/assets/8481776/2919c861-df5f-49a9-a50e-0828eb5fab59)
+![IMG_1204](https://github.com/donpayne/project-possible/assets/8481776/d1e233ab-39c9-48e2-a85a-591897824e21)
+![IMG_1205](https://github.com/donpayne/project-possible/assets/8481776/06507659-d337-49f3-b300-af906aa6a538)
+![IMG_1206](https://github.com/donpayne/project-possible/assets/8481776/237e0ff7-86f6-495b-968a-c004d33fa33a)
+![IMG_1207](https://github.com/donpayne/project-possible/assets/8481776/d262ffd1-0b16-4e3a-b561-b4804f72c185)
+![IMG_1208](https://github.com/donpayne/project-possible/assets/8481776/f127e838-3f6d-4f6e-be1d-bcedd6bc1b75)
+![IMG_1209](https://github.com/donpayne/project-possible/assets/8481776/a19363f1-49a4-4159-be76-0c2164209655)
+![IMG_1210](https://github.com/donpayne/project-possible/assets/8481776/565908ee-4a0d-4030-a396-189ff0e32af1)
+![IMG_1211](https://github.com/donpayne/project-possible/assets/8481776/58d69f0f-e165-49bf-8a48-551d249d1949)
+![IMG_1212](https://github.com/donpayne/project-possible/assets/8481776/c9dee584-19f8-490a-89ae-51f6d886c368)
+![IMG_1213](https://github.com/donpayne/project-possible/assets/8481776/6b6fff52-6992-4689-97f2-d7aa6232d3c9)
+![IMG_1214](https://github.com/donpayne/project-possible/assets/8481776/7502cc6d-8061-40e9-83ae-cb5d8813fe0f)
+![IMG_1215](https://github.com/donpayne/project-possible/assets/8481776/a1928ef3-cc21-41c0-8812-b7cee9f47529)
+![IMG_1216](https://github.com/donpayne/project-possible/assets/8481776/b5fb90b6-ae5d-4b95-aed8-e2083c5b63ed)
+![IMG_1217](https://github.com/donpayne/project-possible/assets/8481776/272e10c8-7296-4cfa-b6b6-9797d2b599ff)
+![IMG_1218](https://github.com/donpayne/project-possible/assets/8481776/8e2d31d9-1525-4b46-8b70-92d314811833)
+![IMG_1219](https://github.com/donpayne/project-possible/assets/8481776/c8760d0d-a974-494d-b836-57500ee51396)
+![IMG_1220](https://github.com/donpayne/project-possible/assets/8481776/a0587df3-5272-4f32-aec2-7990fe9069b8)
+![IMG_1221](https://github.com/donpayne/project-possible/assets/8481776/6d24c424-cdd7-40b4-a7d7-c22b860efaea)
+![IMG_1222](https://github.com/donpayne/project-possible/assets/8481776/a2eb25f9-f9e2-47fe-a432-011d4fef6d67)
+![IMG_1223](https://github.com/donpayne/project-possible/assets/8481776/18b3649e-0bab-4c31-991b-794938b26ccb)
+![IMG_1224](https://github.com/donpayne/project-possible/assets/8481776/e01b8495-c872-497b-88fc-75f5c20f5a6c)
+![IMG_1225](https://github.com/donpayne/project-possible/assets/8481776/52de4137-076a-4f77-b23e-48ad199ef66d)
+![IMG_1226](https://github.com/donpayne/project-possible/assets/8481776/fd699c2a-4f1f-4ac1-a43b-5dcbc4655eae)
+![IMG_1227](https://github.com/donpayne/project-possible/assets/8481776/3203da72-4775-4ab1-aab8-1b70df3f8f19)
+![IMG_1228](https://github.com/donpayne/project-possible/assets/8481776/dd378c8e-a924-48dc-b03a-94ae50fe0380)
+
