@@ -136,6 +136,7 @@ Reinstall MacOS
 ![IMG_1219](https://github.com/donpayne/project-possible/assets/8481776/c8760d0d-a974-494d-b836-57500ee51396)
 ![IMG_1220](https://github.com/donpayne/project-possible/assets/8481776/a0587df3-5272-4f32-aec2-7990fe9069b8)
 ![IMG_1221](https://github.com/donpayne/project-possible/assets/8481776/6d24c424-cdd7-40b4-a7d7-c22b860efaea)
+Congratulations! MacOS is reinstalled. Now go through the wizard to setup some basic things.
 ![IMG_1222](https://github.com/donpayne/project-possible/assets/8481776/a2eb25f9-f9e2-47fe-a432-011d4fef6d67)
 ![IMG_1223](https://github.com/donpayne/project-possible/assets/8481776/18b3649e-0bab-4c31-991b-794938b26ccb)
 ![IMG_1224](https://github.com/donpayne/project-possible/assets/8481776/e01b8495-c872-497b-88fc-75f5c20f5a6c)
