@@ -117,6 +117,7 @@ Power up the computer and login
 ![IMG_1202](https://github.com/donpayne/project-possible/assets/8481776/e2fe3cfd-75da-4dc3-aeaa-3cfb0a5f091c)
 ![IMG_1203](https://github.com/donpayne/project-possible/assets/8481776/2919c861-df5f-49a9-a50e-0828eb5fab59)
 ![IMG_1204](https://github.com/donpayne/project-possible/assets/8481776/d1e233ab-39c9-48e2-a85a-591897824e21)
+Go into Disk Utility
 ![IMG_1205](https://github.com/donpayne/project-possible/assets/8481776/06507659-d337-49f3-b300-af906aa6a538)
 ![IMG_1206](https://github.com/donpayne/project-possible/assets/8481776/237e0ff7-86f6-495b-968a-c004d33fa33a)
 ![IMG_1207](https://github.com/donpayne/project-possible/assets/8481776/d262ffd1-0b16-4e3a-b561-b4804f72c185)
