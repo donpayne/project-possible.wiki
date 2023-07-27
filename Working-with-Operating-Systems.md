@@ -108,8 +108,11 @@ Sometimes, the term "file system" is used in the context of [partitions](https:/
 Most applications you come into contact with require a file system in order to work, so every partition should have one. Also, programs are file system-dependant, meaning you can't use a program on Windows if it was built for use in macOS.
 
 ## Reinstalling MacOS on Macbook Pro
+Shutdown the computer
 ![IMG_1199](https://github.com/donpayne/project-possible/assets/8481776/d79a9704-d686-4b8c-b98f-8fc767559420)
+Hold the command and R buttons
 ![IMG_1200](https://github.com/donpayne/project-possible/assets/8481776/b17b9450-e548-4200-a500-c5f57aa8c6f8)
+Power up the computer
 ![IMG_1201](https://github.com/donpayne/project-possible/assets/8481776/6f18f999-505d-4dac-8876-ae70f7cb2b9e)
 ![IMG_1202](https://github.com/donpayne/project-possible/assets/8481776/e2fe3cfd-75da-4dc3-aeaa-3cfb0a5f091c)
 ![IMG_1203](https://github.com/donpayne/project-possible/assets/8481776/2919c861-df5f-49a9-a50e-0828eb5fab59)
