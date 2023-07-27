@@ -120,8 +120,8 @@ Power up the computer and login
 Go into Disk Utility
 ![IMG_1205](https://github.com/donpayne/project-possible/assets/8481776/06507659-d337-49f3-b300-af906aa6a538)
 ![IMG_1206](https://github.com/donpayne/project-possible/assets/8481776/237e0ff7-86f6-495b-968a-c004d33fa33a)
-![IMG_1207](https://github.com/donpayne/project-possible/assets/8481776/d262ffd1-0b16-4e3a-b561-b4804f72c185)
 Erase the MacIntosh HD
+![IMG_1207](https://github.com/donpayne/project-possible/assets/8481776/d262ffd1-0b16-4e3a-b561-b4804f72c185)
 ![IMG_1208](https://github.com/donpayne/project-possible/assets/8481776/f127e838-3f6d-4f6e-be1d-bcedd6bc1b75)
 ![IMG_1209](https://github.com/donpayne/project-possible/assets/8481776/a19363f1-49a4-4159-be76-0c2164209655)
 ![IMG_1210](https://github.com/donpayne/project-possible/assets/8481776/565908ee-4a0d-4030-a396-189ff0e32af1)
