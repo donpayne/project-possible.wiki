@@ -4,6 +4,8 @@
 * [Harvard University: CS50's Introduction to Artificial Intelligence with Python](https://www.edx.org/course/cs50s-introduction-to-artificial-intelligence-with-python?index=product&queryID=0c8a66948ef005486d8e3b1c9c4434ed&position=3&results_level=first-level-results&term=&objectID=course-3a31db71-de8f-45f1-ae65-11981ed9d680&campaign=CS50%27s+Introduction+to+Artificial+Intelligence+with+Python&source=edX&product_category=course&placement_url=https%3A%2F%2Fwww.edx.org%2Fsearch)
 
 # Harvard CS50 Lectures 2020
+You may wan to set the playback speed a bit slower.  He speaks very fast.
+
 ## Lecture 0 - Scratch
 * [00:00:00](https://www.youtube.com/watch?v=YoXxevp1WRQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=1&t=0s) - Introduction
 * [00:00:49](https://www.youtube.com/watch?v=YoXxevp1WRQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=1&t=49s) - Representation
