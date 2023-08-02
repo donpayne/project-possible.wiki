@@ -5,9 +5,12 @@ We will start out with basic functions of a computer and gradually show how to s
 
 # Inspiration
 [Nimsdai Purja MBE](https://www.nimsdai.com/project-possible)
-
-Between April and October 2019, Nims attempted the most ambitious sequence of climbs of all time: to summit the world’s 14 highest peaks - the 8000’ers, in an astonishing 7 month window. At the time the record stood at just under 8 years.
 ![image](https://github.com/donpayne/project-possible/assets/8481776/ecc18c5a-6e92-4dcf-8434-326337c7dc71)
+Between April and October 2019, Nims attempted the most ambitious sequence of climbs of all time: to summit the world’s 14 highest peaks - the 8000’ers, in an astonishing 7 month window. At the time the record stood at just under 8 years.
+
+The peaks, all within the Himalaya and Karakoram mountain ranges, were not selected because of their infamous technical challenges, nor because of their close proximity, but rather for the one thing they have in common: they are the only summits higher than 8,000m, in the notorious ‘death zone’ where human life cannot exist.
+
+Only 40 climbers have achieved the feat of ascending all 14, 8,000m peaks. The previous world record for one individual to climb them consecutively stood at 7 years 11 months and 14 days held by Jerzy Kukuczka in 1987, and South Korean Kim Chang-ho who beat Kukuczka’s record in 2013 by just 1 month and 8 days. Nims’ vision was to re-write the history books in a monumental manner, this naturally attracted it’s sceptics and to many, the project seemed impossible, despite the expedition title ‘Project Possible’. Securing the financial partners was clearly going to be an additional mountain to climb.
 
 # Syllabus
 - [Working with Numbers](https://github.com/donpayne/project-possible/wiki/Working-with-Numbers)
