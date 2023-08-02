@@ -1,4 +1,5 @@
 # Tutorials
+* [Harvard CS50 Lecture 1 (4:59-33:29)](https://youtu.be/YoXxevp1WRQ?t=299)
 * [Computer Science Basics: Binary ](https://www.youtube.com/watch?v=M41M9ATm49M)
 * [Binary - The SIMPLEST explanation of Counting and Converting Binary numbers](https://www.youtube.com/watch?v=RrJXLdv1i74)
 * [Binary Numbers and Base Systems as Fast as Possible](https://www.youtube.com/watch?v=LpuPe81bc2w)
