@@ -2,7 +2,7 @@
 
 # Harvard CS50 2020
 
-## CS50 2020 - Lecture 0 - Scratch
+## Lecture 0 - Scratch
 [00:00:00](https://www.youtube.com/watch?v=YoXxevp1WRQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=1&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=YoXxevp1WRQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=1&t=49s) - Representation
 [00:07:43](https://www.youtube.com/watch?v=YoXxevp1WRQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=1&t=463s) - Binary
@@ -32,7 +32,7 @@
 [01:36:32](https://www.youtube.com/watch?v=YoXxevp1WRQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=1&t=5792s) - Oscartime
 [01:38:21](https://www.youtube.com/watch?v=YoXxevp1WRQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=1&t=5901s) - Raining Men
 
-## CS50 2020 - Lecture 1 - C
+## Lecture 1 - C
 [00:00:00](https://www.youtube.com/watch?v=zYierUhIFNQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=2&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=zYierUhIFNQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=2&t=49s) - CS50 IDE
 [00:07:42](https://www.youtube.com/watch?v=zYierUhIFNQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=2&t=462s) - hello, world
@@ -68,7 +68,7 @@
 [02:08:31](https://www.youtube.com/watch?v=zYierUhIFNQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=2&t=7711s) - Floating-Point Imprecision
 [02:12:18](https://www.youtube.com/watch?v=zYierUhIFNQ&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=2&t=7938s) - Integer Overflow
 
-# CS50 2020 - Lecture 2 - Arrays
+## Lecture 2 - Arrays
 [00:00:00](https://www.youtube.com/watch?v=tI_tIZFyKBw&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=3&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=tI_tIZFyKBw&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=3&t=49s) - clang
 [00:10:08](https://www.youtube.com/watch?v=tI_tIZFyKBw&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=3&t=608s) - Compiling
@@ -90,7 +90,7 @@
 [02:14:46](https://www.youtube.com/watch?v=tI_tIZFyKBw&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=3&t=8086s) - Readability
 [02:16:27](https://www.youtube.com/watch?v=tI_tIZFyKBw&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=3&t=8187s) - Cryptography
 
-# CS50 2020 - Lecture 3 - Algorithms
+## Lecture 3 - Algorithms
 [00:00:00](https://www.youtube.com/watch?v=gR6nycuZKlM&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=4&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=gR6nycuZKlM&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=4&t=49s) - ddb
 [00:02:53](https://www.youtube.com/watch?v=gR6nycuZKlM&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=4&t=173s) - Arrays
@@ -109,7 +109,7 @@
 [02:04:22](https://www.youtube.com/watch?v=gR6nycuZKlM&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=4&t=7462s) - Merge Sort
 [02:23:00](https://www.youtube.com/watch?v=gR6nycuZKlM&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=4&t=8580s) - Visualizations
 
-# CS50 2020 - Lecture 4 - Memory
+## Lecture 4 - Memory
 [00:00:00](https://www.youtube.com/watch?v=NKTfNv2T0FE&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=5&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=NKTfNv2T0FE&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=5&t=49s) - Hexadecimal
 [00:07:09](https://www.youtube.com/watch?v=NKTfNv2T0FE&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=5&t=429s) - RGB
@@ -136,7 +136,7 @@
 [02:36:21](https://www.youtube.com/watch?v=NKTfNv2T0FE&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=5&t=9381s) - fwrite
 [02:37:37](https://www.youtube.com/watch?v=NKTfNv2T0FE&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=5&t=9457s) - Problem Set 4
 
-# CS50 2020 - Lecture 5 - Data Structures 
+## Lecture 5 - Data Structures 
 [00:00:00](https://www.youtube.com/watch?v=2T-A_GFuoTo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=6&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=2T-A_GFuoTo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=6&t=49s) - Data Structures
 [00:01:27](https://www.youtube.com/watch?v=2T-A_GFuoTo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=6&t=87s) - Arrays
@@ -156,7 +156,7 @@
 [02:18:56](https://www.youtube.com/watch?v=2T-A_GFuoTo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=6&t=8336s) - Dictionaries
 [02:23:21](https://www.youtube.com/watch?v=2T-A_GFuoTo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=6&t=8601s) - Jack Learns the Facts
 
-# CS50 2020 - Lecture 6 - Python
+## Lecture 6 - Python
 [00:00:00](https://www.youtube.com/watch?v=ZEQh45W_UDo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=7&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=ZEQh45W_UDo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=7&t=49s) - Python
 [00:04:14](https://www.youtube.com/watch?v=ZEQh45W_UDo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=7&t=254s) - hello.py
@@ -198,7 +198,7 @@
 [02:29:45](https://www.youtube.com/watch?v=ZEQh45W_UDo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=7&t=8985s) - Speech Recognition
 [02:36:05](https://www.youtube.com/watch?v=ZEQh45W_UDo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=7&t=9365s) - Deepfakes
 
-# CS50 2020 - Lecture 7 - SQL 
+## Lecture 7 - SQL 
 [00:00:00](https://www.youtube.com/watch?v=Wb0DM9I8RDo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=8&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=Wb0DM9I8RDo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=8&t=49s) - Data
 [00:01:34](https://www.youtube.com/watch?v=Wb0DM9I8RDo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=8&t=94s) - Spreadsheets
@@ -234,7 +234,7 @@
 [02:26:02](https://www.youtube.com/watch?v=Wb0DM9I8RDo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=8&t=8762s) - Race Conditions
 [02:32:00](https://www.youtube.com/watch?v=Wb0DM9I8RDo&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=8&t=9120s) - Race Conditions (Demo)
 
-# CS50 2020 - Lecture 8 - HTML, CSS, JavaScript 
+## Lecture 8 - HTML, CSS, JavaScript 
 [00:00:00](https://www.youtube.com/watch?v=5g0x2xv3aHU&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=9&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=5g0x2xv3aHU&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=9&t=49s) - Internet
 [00:03:59](https://www.youtube.com/watch?v=5g0x2xv3aHU&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=9&t=239s) - Routers
@@ -276,7 +276,7 @@
 [02:24:20](https://www.youtube.com/watch?v=5g0x2xv3aHU&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=9&t=8660s) - autocomplete.html
 [02:25:36](https://www.youtube.com/watch?v=5g0x2xv3aHU&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=9&t=8736s) - light.py
 
-# CS50 2020 - Security 
+## Security 
 [00:00:00](https://www.youtube.com/watch?v=qFiAJ1sgYNU&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=10&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=qFiAJ1sgYNU&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=10&t=49s) - Security
 [00:06:27](https://www.youtube.com/watch?v=qFiAJ1sgYNU&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=10&t=387s) - Passcodes
@@ -285,7 +285,7 @@
 [00:41:52](https://www.youtube.com/watch?v=qFiAJ1sgYNU&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=10&t=2512s) - Password Managers
 [00:45:42](https://www.youtube.com/watch?v=qFiAJ1sgYNU&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=10&t=2742s) - Encryption
 
-# CS50 2020 - Lecture 9 - Flask 
+## Lecture 9 - Flask 
 [00:00:00](https://www.youtube.com/watch?v=x_c8pTW8ZUc&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=11&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=x_c8pTW8ZUc&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=11&t=49s) - Web Servers
 [00:04:26](https://www.youtube.com/watch?v=x_c8pTW8ZUc&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=11&t=266s) - Flask
@@ -305,7 +305,7 @@
 [02:09:55](https://www.youtube.com/watch?v=x_c8pTW8ZUc&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=11&t=7795s) - shows
 [02:25:47](https://www.youtube.com/watch?v=x_c8pTW8ZUc&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=11&t=8747s) - Ajax
 
-#  CS50 2020 - Artificial Intelligence 
+## Artificial Intelligence 
 [00:00:00](https://www.youtube.com/watch?v=eey91kzfOZs&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=12&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=eey91kzfOZs&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=12&t=49s) - Decision-Making
 [00:06:44](https://www.youtube.com/watch?v=eey91kzfOZs&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=12&t=404s) - Decision Trees
@@ -325,7 +325,7 @@
 [01:01:31](https://www.youtube.com/watch?v=eey91kzfOZs&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=12&t=3691s) - Genetic Algorithms (continued)
 [01:02:31](https://www.youtube.com/watch?v=eey91kzfOZs&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=12&t=3751s) - Neural Networks
 
-# CS50 2020 - Lecture 10 - Ethics 
+## Lecture 10 - Ethics 
 [00:00:00](https://www.youtube.com/watch?v=eNxMn7slmwI&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=13&t=0s) - Introduction
 [00:00:49](https://www.youtube.com/watch?v=eNxMn7slmwI&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=13&t=49s) - Thank Yous
 [00:05:03](https://www.youtube.com/watch?v=eNxMn7slmwI&list=PLhQjrBD2T382_R182iC2gNZI9HzWFMC_8&index=13&t=303s) - Looking Back
