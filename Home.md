@@ -5,8 +5,8 @@ We will start out with basic functions of a computer and gradually show how to s
 
 # Inspiration
 [Nimsdai Purja MBE](https://www.nimsdai.com/project-possible)
-![image](https://github.com/donpayne/project-possible/assets/8481776/ecc18c5a-6e92-4dcf-8434-326337c7dc71)
 Between April and October 2019, Nims attempted the most ambitious sequence of climbs of all time: to summit the world’s 14 highest peaks - the 8000’ers, in an astonishing 7 month window. At the time the record stood at just under 8 years.
+![image](https://github.com/donpayne/project-possible/assets/8481776/ecc18c5a-6e92-4dcf-8434-326337c7dc71)
 
 # Syllabus
 - [Working with Numbers](https://github.com/donpayne/project-possible/wiki/Working-with-Numbers)
