@@ -1,4 +1,3 @@
-# Syllabus
 - [Working with Numbers](https://github.com/donpayne/project-possible/wiki/Working-with-Numbers)
     - Binary
     - ASCII
