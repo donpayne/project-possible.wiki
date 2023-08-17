@@ -129,20 +129,20 @@ Both MAC addresses and IP addresses serve the same purpose, which is to identify
 The following list highlights the key [differences between a MAC address and an IP address](https://www.techtarget.com/searchnetworking/answer/What-is-the-difference-between-an-IP-address-and-a-physical-address).
 MAC address
 
-*     is a unique hardware identifier that recognizes devices on a local scale;
-*     is hardcoded into the device during manufacturing;
-*     is sometimes called a physical address;
-*     can be used by a device for sending data to all devices on the same network through the broadcast MAC address;
-*     resides at Layer 2 of the OSI or [TCP/IP](https://www.techtarget.com/searchnetworking/definition/TCP-IP) reference model; and
-*     is permanent and unchangeable.
+* is a unique hardware identifier that recognizes devices on a local scale;
+* is hardcoded into the device during manufacturing;
+* is sometimes called a physical address;
+* can be used by a device for sending data to all devices on the same network through the broadcast MAC address;
+* resides at Layer 2 of the OSI or [TCP/IP](https://www.techtarget.com/searchnetworking/definition/TCP-IP) reference model; and
+* is permanent and unchangeable.
 
 IP address
 
-*     helps identify a network connection;
-*     is assigned by the network administrator or [internet service provider](https://www.techtarget.com/whatis/definition/ISP-Internet-service-provider);
-*     describes how the devices on the internet communicate on a global scale;
-*     can be used for broadcasting or multicasting;
-*     resides at Layer 3, or the [network layer](https://www.techtarget.com/searchnetworking/definition/Network-layer), of the TCP/IP or OSI model;
+* helps identify a network connection;
+* is assigned by the network administrator or [internet service provider](https://www.techtarget.com/whatis/definition/ISP-Internet-service-provider);
+* describes how the devices on the internet communicate on a global scale;
+* can be used for broadcasting or multicasting;
+* resides at Layer 3, or the [network layer](https://www.techtarget.com/searchnetworking/definition/Network-layer), of the TCP/IP or OSI model;
 * can be changed at any time;
 * is sometimes referred to as the logical address; and
 * is assigned to devices [through software configurations](https://www.techtarget.com/searchitoperations/feature/The-evolution-and-history-of-software-configuration-management).
