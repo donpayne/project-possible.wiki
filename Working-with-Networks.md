@@ -35,6 +35,8 @@ For Windows-based machines, there are two ways to find the MAC address.
 MAC address Windows machine
 This screenshot shows how to find the MAC address of a Windows-based machine using the command prompt.
 
+![image](https://github.com/donpayne/project-possible/assets/8481776/4ba619c4-8292-4b1e-833a-14e027d6545a)
+
 Method 1: Using the command prompt
 
     Type cmd or [command prompt](https://www.techtarget.com/whatis/definition/command-prompt) in the search box of the taskbar. For older versions of Windows, right-click on the Start button, and select command prompt from the menu.
