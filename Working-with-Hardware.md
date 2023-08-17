@@ -75,6 +75,28 @@ Memory size
 Memory is designed for fast access and typically stores only the data and instructions that are necessary for the currently running programs on a computer.
 Computer memory isn't infinite, so there's a limit to how much data we can input before we overflow the memory. Computers also vary a lot in memory size, usually because of physical size constraints. A desktop computer can remember more than your phone, but your phone can remember more than the Raspberry Pi. 
 
+My own MacBookPro has 16 GB of RAM, which is more than enough for my needs:
+![image](https://github.com/donpayne/project-possible/assets/8481776/892be2bc-fbe7-40d2-9c4a-60f5f20abd2f)
+
+Memory types
+This type of memory, also called main memory or RAM (Random Access Memory), is only used for temporary storage of data. When you restart a computer, it typically wipes the memory entirely. Memory wouldn't be a good place to store data for later, like files and programs.
+Computers store long-term data in a different type of memory: external memory or secondary storage, like a hard drive or USB drive. We'll learn about that next.
+
+* [Secondary memory](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-secondary-memory)
+
+When computers need to store data for long-term retrieval, they use secondary memory, also known as auxiliary storage or external memory.
+Storage types
+Personal computers come with a hard drive, a permanently attached secondary storage. Many computers have input ports for USB drives or SD cards, forms of portable secondary storage. That allows us to store lots on our computers, but also to easily transfer from one computer to another. 
+![image](https://github.com/donpayne/project-possible/assets/8481776/e6d183f7-804e-492b-86ee-45bc5dc90e32)
+
+Secondary storage devices can be implemented using a variety of electronic technologies, like flash memory, optical discs, and magnetic disks.
+Storage speed
+To the computer, all secondary storage acts the same way. The CPU can write data into storage and it can read data from storage.
+To the user, what matters is the speed of those read/write operations. Flash memory is faster than its predecessors, so most new computers come with that.
+🔍 What secondary storage does your computer use? You can typically find that information if you poke around your system settings. I discovered that my Mac uses flash memory:
+![image](https://github.com/donpayne/project-possible/assets/8481776/626b7d9a-b4de-417b-8155-63f11d8bd801)
+
+
 
 ## CPU Definition
 
