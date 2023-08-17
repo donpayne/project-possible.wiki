@@ -124,6 +124,7 @@ What is the difference between a MAC address vs. IP address?
 
 Both MAC addresses and IP addresses serve the same purpose, which is to identify a device on a network. While the MAC address identifies the physical address of a device on the same local network, the IP address identifies the device globally or through its internet address.
 
+[MAC vs. IP Address: What's the Difference?](https://youtu.be/_SxUlR6L-pk)
 ![image](https://github.com/donpayne/project-possible/assets/8481776/166726e4-4afe-440f-9759-bed5443bb284)
 
 The following list highlights the key [differences between a MAC address and an IP address](https://www.techtarget.com/searchnetworking/answer/What-is-the-difference-between-an-IP-address-and-a-physical-address).
@@ -146,5 +147,3 @@ IP address
 * can be changed at any time
 * is sometimes referred to as the logical address
 * is assigned to devices [through software configurations](https://www.techtarget.com/searchitoperations/feature/The-evolution-and-history-of-software-configuration-management)
-
-[MAC vs. IP Address: What's the Difference?](https://youtu.be/_SxUlR6L-pk)
