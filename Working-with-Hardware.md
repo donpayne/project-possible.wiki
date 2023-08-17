@@ -25,6 +25,7 @@ An illustration of the components of a computer. A keyboard is labeled as "input
 As computer users, we're the most familiar with the parts of the computer that we interact with daily: the input and output devices.
 
 **Input**
+
 The very first computers only accepted "punch cards" as input. Computer scientists had to carefully punch out their instructions and then feed the cards into the computer. 
 ![image](https://github.com/donpayne/project-possible/assets/8481776/9d5d84ea-53b0-4b26-9cbd-d635274626b0)
 
@@ -35,6 +36,7 @@ There are hundreds of other input devices, like microphones to capture sound wav
 Computers also receive input from their environment using "sensors", like motion sensors that detect changes in movement. 
 
 **Output**
+
 Once the CPU is done processing the data, it often needs to output a result.
 A standard output device is the computer monitor, which displays text, images, and user interface elements by lighting up thousands of pixels with different colors.
 ![image](https://github.com/donpayne/project-possible/assets/8481776/c654b63c-38e6-4975-807b-e4bc0cf3a859)
@@ -49,7 +51,9 @@ For example, a simple calculator program might instruct the CPU to take two numb
 ![image](https://github.com/donpayne/project-possible/assets/8481776/3a2e9994-b2ba-4d88-b41f-56d101e98167)
 
 The CPU can process those instructions easily, thanks to a control unit that knows how to interpret program instructions and an Arithmetic Logic Unit (ALU) that knows how to add numbers. With the control unit and ALU combined, the CPU can process much more complex programs than a simple calculator.
-Inside the CPU
+
+**Inside the CPU**
+
 At the hardware level, a CPU is an integrated circuit, also known as a chip. An integrated circuit "integrates" millions or billions of tiny electrical parts, arranging them into circuits and fitting them all into a compact box. 
 ![image](https://github.com/donpayne/project-possible/assets/8481776/6cb9b84b-688b-49fa-98d7-d7e43f464fb0)
 
@@ -71,26 +75,32 @@ Let's say we ask a computer to add 2 + 4. Here's what it will do:
 Since the CPU is constantly using data from memory, they're connected via a memory bus, a high speed communication transfer system, typically made from wires, conductors, or optical fibers.
 ![image](https://github.com/donpayne/project-possible/assets/8481776/03ae5d9f-fae7-4e79-b7e6-ea4361980ec5)
 
-Memory size
+**Memory size**
+
 Memory is designed for fast access and typically stores only the data and instructions that are necessary for the currently running programs on a computer.
 Computer memory isn't infinite, so there's a limit to how much data we can input before we overflow the memory. Computers also vary a lot in memory size, usually because of physical size constraints. A desktop computer can remember more than your phone, but your phone can remember more than the Raspberry Pi. 
 
 My own MacBookPro has 16 GB of RAM, which is more than enough for my needs:
 ![image](https://github.com/donpayne/project-possible/assets/8481776/892be2bc-fbe7-40d2-9c4a-60f5f20abd2f)
 
-Memory types
+**Memory types**
+
 This type of memory, also called main memory or RAM (Random Access Memory), is only used for temporary storage of data. When you restart a computer, it typically wipes the memory entirely. Memory wouldn't be a good place to store data for later, like files and programs.
 Computers store long-term data in a different type of memory: external memory or secondary storage, like a hard drive or USB drive. We'll learn about that next.
 
 * [Secondary memory](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-secondary-memory)
 
 When computers need to store data for long-term retrieval, they use secondary memory, also known as auxiliary storage or external memory.
-Storage types
+
+**Storage types**
+
 Personal computers come with a hard drive, a permanently attached secondary storage. Many computers have input ports for USB drives or SD cards, forms of portable secondary storage. That allows us to store lots on our computers, but also to easily transfer from one computer to another. 
 ![image](https://github.com/donpayne/project-possible/assets/8481776/e6d183f7-804e-492b-86ee-45bc5dc90e32)
 
 Secondary storage devices can be implemented using a variety of electronic technologies, like flash memory, optical discs, and magnetic disks.
-Storage speed
+
+**Storage speed**
+
 To the computer, all secondary storage acts the same way. The CPU can write data into storage and it can read data from storage.
 To the user, what matters is the speed of those read/write operations. Flash memory is faster than its predecessors, so most new computers come with that.
 🔍 What secondary storage does your computer use? You can typically find that information if you poke around your system settings. I discovered that my Mac uses flash memory:
