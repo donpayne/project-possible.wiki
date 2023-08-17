@@ -18,6 +18,44 @@ This diagram visualizes that flow:
 An illustration of the components of a computer. A keyboard is labeled as "input" and an arrow flows from the keyboard to two components labeled as "CPU" and "memory". An arrow flows from them to a monitor labeled as "output".
 An illustration of the components of a computer. A keyboard is labeled as "input" and an arrow flows from the keyboard to two components labeled as "CPU" and "memory". An arrow flows from them to a monitor labeled as "output".
 
+* [CPU, memory, input & output](https://youtu.be/MMzdKTtUIFM)
+
+* [Input & output devices](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/input-output-devices)
+
+As computer users, we're the most familiar with the parts of the computer that we interact with daily: the input and output devices.
+
+**Input**
+The very first computers only accepted "punch cards" as input. Computer scientists had to carefully punch out their instructions and then feed the cards into the computer. 
+![image](https://github.com/donpayne/project-possible/assets/8481776/9d5d84ea-53b0-4b26-9cbd-d635274626b0)
+
+Fortunately, computers have come a long way since the 1970s, and we can now input data into them using a variety of easy-to-use devices. The most common input devices are the keyboard, mouse, and touch screen. 
+![image](https://github.com/donpayne/project-possible/assets/8481776/9a512cac-308d-4342-be3c-6bcbbb37388f)
+
+There are hundreds of other input devices, like microphones to capture sound waves, scanners to capture image data, and virtual reality devices to capture our body movements.
+Computers also receive input from their environment using "sensors", like motion sensors that detect changes in movement. 
+
+**Output**
+Once the CPU is done processing the data, it often needs to output a result.
+A standard output device is the computer monitor, which displays text, images, and user interface elements by lighting up thousands of pixels with different colors.
+![image](https://github.com/donpayne/project-possible/assets/8481776/c654b63c-38e6-4975-807b-e4bc0cf3a859)
+
+There are many other ways a computer could output data. As long as the output device can interpret a stream of 1s and 0s, it can turn that data into anything - headphones output sound, printers output ink on paper, and projectors output light.
+
+* [Central Processing Unit (CPU)](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/central-processing-unit-cpu)
+
+The CPU is the brain of a computer, containing all the circuitry needed to process input, store data, and output results.
+The CPU is constantly following instructions of computer programs that tell it which data to process and how to process it. Without a CPU, we could not run programs on a computer.
+For example, a simple calculator program might instruct the CPU to take two numbers, 2 and 2, add them, and send back the result.
+![image](https://github.com/donpayne/project-possible/assets/8481776/3a2e9994-b2ba-4d88-b41f-56d101e98167)
+
+The CPU can process those instructions easily, thanks to a control unit that knows how to interpret program instructions and an Arithmetic Logic Unit (ALU) that knows how to add numbers. With the control unit and ALU combined, the CPU can process much more complex programs than a simple calculator.
+Inside the CPU
+At the hardware level, a CPU is an integrated circuit, also known as a chip. An integrated circuit "integrates" millions or billions of tiny electrical parts, arranging them into circuits and fitting them all into a compact box. 
+![image](https://github.com/donpayne/project-possible/assets/8481776/6cb9b84b-688b-49fa-98d7-d7e43f464fb0)
+
+We can visualize the layers of the CPU chip:
+
+
 ## CPU Definition
 
 A central processing unit (CPU) is a type of processor that serves as the main logic and control unit of a computer.
