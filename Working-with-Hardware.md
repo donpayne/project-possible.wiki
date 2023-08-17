@@ -117,9 +117,9 @@ What secondary storage does your computer use? You can typically find that infor
 
 ![image](https://github.com/donpayne/project-possible/assets/8481776/626b7d9a-b4de-417b-8155-63f11d8bd801)
 
+## Definitions
 
-
-## CPU Definition
+### CPU
 
 A central processing unit (CPU) is a type of processor that serves as the main logic and control unit of a computer.
 
@@ -144,7 +144,7 @@ Modern CPUs are vastly more complex and powerful. They typically contain tens of
 For example, Intel's new Core Duo microprocessor, which was released in January 2006, contains approximately 151 million transistors and is expected to eventually have speeds of as high as 2.5GHz. It is also the world's first low power dual core processor, featuring a power consumption of only 25W. A dual core processor is a CPU that combines two sets of processing circuitry into a single package in order to 
 improve performance. The Core Duo is the first Intel processor to be used in Macintosh computers.
 
-## Memory Definition
+### Memory
 
 Memory, as it is used with regard to [computers](http://www.linfo.org/computer.html), most commonly refers to semiconductor devices whose contents can be accessed (i.e., read and written to) at extremely high speeds but which are retained only temporarily (i.e., while in use or, at most, while the power supply remains on).
 
@@ -208,7 +208,7 @@ Electrically erasable programmable read-only memory (EEPROM) is a type of PROM w
 
 Computers almost always contain a small amount of some type of built-in ROM. It is used to hold the [BIOS](http://www.linfo.org/bios.html) (basic input output system), which is used to boot up the system. It is also used to hold fixed logic for various hardware devices (e.g., disk drives) and peripherals.
 
-## RAM: A Brief Introduction
+### RAM
 
 The term random access memory (RAM) is commonly used as a synonym for the main memory (also called primary memory or just [memory](http://www.linfo.org/memory.html)) of a [computer](http://www.linfo.org/computer.html). This is because such memory is generally composed entirely of RAM chips.
 
@@ -246,7 +246,7 @@ Although the amount of RAM on computers has continued to increase, so have the r
 
 When all of the RAM is being used (e.g., if there are many programs open simultaneously or if one very large program is in use), a computer can employ [virtual memory](http://www.linfo.org/virtual.html) to effectively increase the system's total memory. Virtual memory is the utilization of space on a HDD to free up space in the RAM and thus simulate additional main memory. The operating system accomplishes this by transferring data that is not immediately needed from the RAM to [swap space](http://www.linfo.org/swap_space.html) on the HDD, and when that data is required again, by copying it back into memory.
 
-## Storage Definition
+### Storage
 
 Storage in a [computer](http://www.linfo.org/computer.html) context refers to devices or media that can retain [data](http://www.linfo.org/data.html) for relatively long periods of time, for example, years or even decades.
 
@@ -260,7 +260,7 @@ Examples of storage devices include [hard disk drives](http://www.linfo.org/hdd.
 
 There is a close relationship between storage and memory. This is because data frequently moves back and forth between the two at high speed when a computer is in operation. The relationship is particularly intimate in the case of [virtual memory](http://www.linfo.org/virtual.html), which is the use of space on a HDD to simulate additional RAM by transferring data that is not immediately needed to the HDD and then copying it back into memory when it is needed again.
 
-## Hard Disk Drive Definition
+### Hard Disk Drive
 
 A hard disk drive (HDD) is a type of electromagnetic data storage device that features an outstanding combination of high capacity, high speed, high reliability, small size and low cost. Thus HDDs serve as the main storage device on most computers as well as for a growing number of other products, including video surveillance equipment, scientific instrumentation, cameras, set top boxes for televisions, satellite TV receivers and portable music players (such as Apple's iPod).
 
@@ -292,7 +292,7 @@ However, because the cost on a per-bit basis is still far higher for flash memor
 
 HDDs acquired the hard in their name from the fact that the magnetically coated [platters](http://www.linfo.org/platter.html) inside of them are rigid, in contrast to the very flexible nature of the first floppy disks.
 
-## Solid State Drive - Flash Memory Definition
+### Solid State Drive - Flash Memory
 
 Flash memory, sometimes called flash RAM, is a type of semiconductor device that combines important features of both [memory](http://www.linfo.org/memory.html) and [storage](http://www.linfo.org/storage.html). These features include high-speed access and retention of data in the absence of a power supply.
 
