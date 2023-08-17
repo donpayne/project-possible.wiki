@@ -7,6 +7,16 @@
 * [How do hard drives work?](https://www.youtube.com/watch?v=wteUW2sL7bc)
 * [How Does Blu-ray Work?](https://www.youtube.com/watch?v=H-jxTzFrnpg)
 
+## Basics
+[What are the parts of a computer?](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-components-introduction)
+At a high level, all computers are made up of a processor (CPU), memory, and input/output devices.
+Each computer receives input from a variety of devices, processes that data with the CPU and memory, and sends results to some form of output.
+This diagram visualizes that flow:
+![image](https://github.com/donpayne/project-possible/assets/8481776/678a6169-81f9-4f17-8f42-7cc50f6fcc0d)
+
+An illustration of the components of a computer. A keyboard is labeled as "input" and an arrow flows from the keyboard to two components labeled as "CPU" and "memory". An arrow flows from them to a monitor labeled as "output".
+An illustration of the components of a computer. A keyboard is labeled as "input" and an arrow flows from the keyboard to two components labeled as "CPU" and "memory". An arrow flows from them to a monitor labeled as "output".
+
 ## CPU Definition
 
 A central processing unit (CPU) is a type of processor that serves as the main logic and control unit of a computer.
