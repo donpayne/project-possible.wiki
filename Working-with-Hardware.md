@@ -8,7 +8,8 @@
 * [How Does Blu-ray Work?](https://www.youtube.com/watch?v=H-jxTzFrnpg)
 
 ## Basics
-[What are the parts of a computer?](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-components-introduction)
+* [What are the parts of a computer?](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-components-introduction)
+
 At a high level, all computers are made up of a processor (CPU), memory, and input/output devices.
 Each computer receives input from a variety of devices, processes that data with the CPU and memory, and sends results to some form of output.
 This diagram visualizes that flow:
