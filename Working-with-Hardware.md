@@ -54,6 +54,26 @@ At the hardware level, a CPU is an integrated circuit, also known as a chip. An 
 ![image](https://github.com/donpayne/project-possible/assets/8481776/6cb9b84b-688b-49fa-98d7-d7e43f464fb0)
 
 We can visualize the layers of the CPU chip:
+![image](https://github.com/donpayne/project-possible/assets/8481776/118a4e92-2181-4d2a-8b2d-6ee26458e7d1)
+
+Some of those layers are physical devices, like the chip and transistors, and some of those layers are abstractions, like logic circuits and gates.
+It's impressive that we can put together seemingly simple devices like logic gates to create CPUs that power complex devices like our phones, computers, and even self-driving cars.
+
+* [Computer memory](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-memory)
+
+When input devices send binary data to a CPU, it immediately stores that data in memory to make it easier to process.
+Let's say we ask a computer to add 2 + 4. Here's what it will do:
+
+    Store 2 (001000100010) and 4 (010001000100) in memory
+    Use a circuit in the CPU to calculate the result
+    Store 6 (011001100110) in memory
+
+Since the CPU is constantly using data from memory, they're connected via a memory bus, a high speed communication transfer system, typically made from wires, conductors, or optical fibers.
+![image](https://github.com/donpayne/project-possible/assets/8481776/03ae5d9f-fae7-4e79-b7e6-ea4361980ec5)
+
+Memory size
+Memory is designed for fast access and typically stores only the data and instructions that are necessary for the currently running programs on a computer.
+Computer memory isn't infinite, so there's a limit to how much data we can input before we overflow the memory. Computers also vary a lot in memory size, usually because of physical size constraints. A desktop computer can remember more than your phone, but your phone can remember more than the Raspberry Pi. 
 
 
 ## CPU Definition
