@@ -13,7 +13,7 @@
 ![image](https://github.com/donpayne/project-possible/assets/8481776/a49a1b2a-2ba3-4a94-99c6-7e1f6cbe55ff)
 
 ## [MAC Address](https://www.techtarget.com/searchnetworking/definition/MAC-address)
-What is a MAC address (media access control address)?
+### What is a MAC address?
 
 A MAC address (media access control address) is a 12-digit [hexadecimal](https://www.techtarget.com/whatis/definition/hexadecimal) number assigned to each device connected to the network. Primarily specified as a [unique identifier](https://www.techtarget.com/iotagenda/definition/unique-identifier-UID) during device manufacturing, the MAC address is often found on a device's network interface card ([NIC](https://www.techtarget.com/searchnetworking/definition/network-interface-card)). A MAC address is required when trying to locate a device or when performing diagnostics on a network device.
 
@@ -149,7 +149,7 @@ The following list highlights the key [differences between a MAC address and an 
 * is assigned to devices [through software configurations](https://www.techtarget.com/searchitoperations/feature/The-evolution-and-history-of-software-configuration-management)
 
 ## [IP address](https://www.techtarget.com/whatis/definition/IP-address-Internet-Protocol-Address)
-### What is an IP address (Internet Protocol address)?
+### What is an IP address?
 
 An Internet Protocol (IP) address is a unique numerical identifier for every device or network that connects to the internet. Typically assigned by an internet service provider ([ISP](https://www.techtarget.com/whatis/definition/ISP-Internet-service-provider)), an IP address is an online device address used for communicating across the internet.
 
