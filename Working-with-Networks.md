@@ -143,8 +143,8 @@ IP address
 *     describes how the devices on the internet communicate on a global scale;
 *     can be used for broadcasting or multicasting;
 *     resides at Layer 3, or the [network layer](https://www.techtarget.com/searchnetworking/definition/Network-layer), of the TCP/IP or OSI model;
-*     can be changed at any time;
-*     is sometimes referred to as the logical address; and
-*     is assigned to devices [through software configurations](https://www.techtarget.com/searchitoperations/feature/The-evolution-and-history-of-software-configuration-management).
+* can be changed at any time;
+* is sometimes referred to as the logical address; and
+* is assigned to devices [through software configurations](https://www.techtarget.com/searchitoperations/feature/The-evolution-and-history-of-software-configuration-management).
 
 * [MAC vs. IP Address: What's the Difference?](https://youtu.be/_SxUlR6L-pk)
