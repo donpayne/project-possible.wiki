@@ -120,7 +120,7 @@ There are three types of MAC addresses:
 * Multicast MAC address. A source device can transmit a data frame to multiple devices by using a [multicast](https://www.techtarget.com/searchnetworking/definition/multicast) A multicast group [IP address](https://www.techtarget.com/whatis/definition/IP-address-Internet-Protocol-Address) is assigned to devices belonging to the multicast group.
 * Broadcast MAC address. This address represents every device on a given network. The purpose of a broadcast domain is to enable a source device to send data to every device on the network by using the broadcast address as the destination's MAC address.
 
-What is the difference between a MAC address vs. IP address?
+### What is the difference between a MAC address vs. IP address?
 
 Both MAC addresses and IP addresses serve the same purpose, which is to identify a device on a network. While the MAC address identifies the physical address of a device on the same local network, the IP address identifies the device globally or through its internet address.
 
@@ -149,7 +149,7 @@ The following list highlights the key [differences between a MAC address and an 
 * is assigned to devices [through software configurations](https://www.techtarget.com/searchitoperations/feature/The-evolution-and-history-of-software-configuration-management)
 
 ## [IP address](https://www.techtarget.com/whatis/definition/IP-address-Internet-Protocol-Address)
-What is an IP address (Internet Protocol address)?
+### What is an IP address (Internet Protocol address)?
 
 An Internet Protocol (IP) address is a unique numerical identifier for every device or network that connects to the internet. Typically assigned by an internet service provider ([ISP](https://www.techtarget.com/whatis/definition/ISP-Internet-service-provider)), an IP address is an online device address used for communicating across the internet.
 
@@ -164,7 +164,7 @@ Every time a request is made to access a website, the requesting computer needs 
 
 [What is TCP/IP and How Does It Work?](https://www.youtube.com/watch?v=614QGgw_FA4)
 
-IPv4 vs IPv6: What’s the difference?
+### IPv4 vs IPv6: What’s the difference?
 
 Both IPv4 and IPv6 identify connected devices on the network. However, there are slight differences in the way they operate. IPv6 is the newer IP version and was introduced to address the limitations IPv4 posed on the availability of IP addresses.
 
