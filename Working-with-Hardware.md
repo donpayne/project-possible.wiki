@@ -13,6 +13,7 @@
 At a high level, all computers are made up of a processor (CPU), memory, and input/output devices.
 Each computer receives input from a variety of devices, processes that data with the CPU and memory, and sends results to some form of output.
 This diagram visualizes that flow:
+
 ![image](https://github.com/donpayne/project-possible/assets/8481776/678a6169-81f9-4f17-8f42-7cc50f6fcc0d)
 
 An illustration of the components of a computer. A keyboard is labeled as "input" and an arrow flows from the keyboard to two components labeled as "CPU" and "memory". An arrow flows from them to a monitor labeled as "output".
@@ -27,9 +28,11 @@ As computer users, we're the most familiar with the parts of the computer that w
 **Input**
 
 The very first computers only accepted "punch cards" as input. Computer scientists had to carefully punch out their instructions and then feed the cards into the computer. 
+
 ![image](https://github.com/donpayne/project-possible/assets/8481776/9d5d84ea-53b0-4b26-9cbd-d635274626b0)
 
 Fortunately, computers have come a long way since the 1970s, and we can now input data into them using a variety of easy-to-use devices. The most common input devices are the keyboard, mouse, and touch screen. 
+
 ![image](https://github.com/donpayne/project-possible/assets/8481776/9a512cac-308d-4342-be3c-6bcbbb37388f)
 
 There are hundreds of other input devices, like microphones to capture sound waves, scanners to capture image data, and virtual reality devices to capture our body movements.
@@ -39,6 +42,7 @@ Computers also receive input from their environment using "sensors", like motion
 
 Once the CPU is done processing the data, it often needs to output a result.
 A standard output device is the computer monitor, which displays text, images, and user interface elements by lighting up thousands of pixels with different colors.
+
 ![image](https://github.com/donpayne/project-possible/assets/8481776/c654b63c-38e6-4975-807b-e4bc0cf3a859)
 
 There are many other ways a computer could output data. As long as the output device can interpret a stream of 1s and 0s, it can turn that data into anything - headphones output sound, printers output ink on paper, and projectors output light.
@@ -48,6 +52,7 @@ There are many other ways a computer could output data. As long as the output de
 The CPU is the brain of a computer, containing all the circuitry needed to process input, store data, and output results.
 The CPU is constantly following instructions of computer programs that tell it which data to process and how to process it. Without a CPU, we could not run programs on a computer.
 For example, a simple calculator program might instruct the CPU to take two numbers, 2 and 2, add them, and send back the result.
+
 ![image](https://github.com/donpayne/project-possible/assets/8481776/3a2e9994-b2ba-4d88-b41f-56d101e98167)
 
 The CPU can process those instructions easily, thanks to a control unit that knows how to interpret program instructions and an Arithmetic Logic Unit (ALU) that knows how to add numbers. With the control unit and ALU combined, the CPU can process much more complex programs than a simple calculator.
@@ -55,9 +60,11 @@ The CPU can process those instructions easily, thanks to a control unit that kno
 **Inside the CPU**
 
 At the hardware level, a CPU is an integrated circuit, also known as a chip. An integrated circuit "integrates" millions or billions of tiny electrical parts, arranging them into circuits and fitting them all into a compact box. 
+
 ![image](https://github.com/donpayne/project-possible/assets/8481776/6cb9b84b-688b-49fa-98d7-d7e43f464fb0)
 
 We can visualize the layers of the CPU chip:
+
 ![image](https://github.com/donpayne/project-possible/assets/8481776/118a4e92-2181-4d2a-8b2d-6ee26458e7d1)
 
 Some of those layers are physical devices, like the chip and transistors, and some of those layers are abstractions, like logic circuits and gates.
@@ -73,6 +80,7 @@ Let's say we ask a computer to add 2 + 4. Here's what it will do:
     Store 6 (011001100110) in memory
 
 Since the CPU is constantly using data from memory, they're connected via a memory bus, a high speed communication transfer system, typically made from wires, conductors, or optical fibers.
+
 ![image](https://github.com/donpayne/project-possible/assets/8481776/03ae5d9f-fae7-4e79-b7e6-ea4361980ec5)
 
 **Memory size**
@@ -81,6 +89,7 @@ Memory is designed for fast access and typically stores only the data and instru
 Computer memory isn't infinite, so there's a limit to how much data we can input before we overflow the memory. Computers also vary a lot in memory size, usually because of physical size constraints. A desktop computer can remember more than your phone, but your phone can remember more than the Raspberry Pi. 
 
 My own MacBookPro has 16 GB of RAM, which is more than enough for my needs:
+
 ![image](https://github.com/donpayne/project-possible/assets/8481776/892be2bc-fbe7-40d2-9c4a-60f5f20abd2f)
 
 **Memory types**
@@ -95,6 +104,7 @@ When computers need to store data for long-term retrieval, they use secondary me
 **Storage types**
 
 Personal computers come with a hard drive, a permanently attached secondary storage. Many computers have input ports for USB drives or SD cards, forms of portable secondary storage. That allows us to store lots on our computers, but also to easily transfer from one computer to another. 
+
 ![image](https://github.com/donpayne/project-possible/assets/8481776/e6d183f7-804e-492b-86ee-45bc5dc90e32)
 
 Secondary storage devices can be implemented using a variety of electronic technologies, like flash memory, optical discs, and magnetic disks.
@@ -103,7 +113,8 @@ Secondary storage devices can be implemented using a variety of electronic techn
 
 To the computer, all secondary storage acts the same way. The CPU can write data into storage and it can read data from storage.
 To the user, what matters is the speed of those read/write operations. Flash memory is faster than its predecessors, so most new computers come with that.
-🔍 What secondary storage does your computer use? You can typically find that information if you poke around your system settings. I discovered that my Mac uses flash memory:
+What secondary storage does your computer use? You can typically find that information if you poke around your system settings. I discovered that my Mac uses flash memory:
+
 ![image](https://github.com/donpayne/project-possible/assets/8481776/626b7d9a-b4de-417b-8155-63f11d8bd801)
 
 
