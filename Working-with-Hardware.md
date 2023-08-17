@@ -8,7 +8,7 @@
 * [How Does Blu-ray Work?](https://www.youtube.com/watch?v=H-jxTzFrnpg)
 
 ## Basics
-* [What are the parts of a computer?](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-components-introduction)
+### [What are the parts of a computer?](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-components-introduction)
 
 At a high level, all computers are made up of a processor (CPU), memory, and input/output devices.
 Each computer receives input from a variety of devices, processes that data with the CPU and memory, and sends results to some form of output.
@@ -18,9 +18,9 @@ This diagram visualizes that flow:
 An illustration of the components of a computer. A keyboard is labeled as "input" and an arrow flows from the keyboard to two components labeled as "CPU" and "memory". An arrow flows from them to a monitor labeled as "output".
 An illustration of the components of a computer. A keyboard is labeled as "input" and an arrow flows from the keyboard to two components labeled as "CPU" and "memory". An arrow flows from them to a monitor labeled as "output".
 
-* [CPU, memory, input & output](https://youtu.be/MMzdKTtUIFM)
+### [CPU, memory, input & output](https://youtu.be/MMzdKTtUIFM)
 
-* [Input & output devices](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/input-output-devices)
+### [Input & output devices](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/input-output-devices)
 
 As computer users, we're the most familiar with the parts of the computer that we interact with daily: the input and output devices.
 
@@ -43,7 +43,7 @@ A standard output device is the computer monitor, which displays text, images, a
 
 There are many other ways a computer could output data. As long as the output device can interpret a stream of 1s and 0s, it can turn that data into anything - headphones output sound, printers output ink on paper, and projectors output light.
 
-* [Central Processing Unit (CPU)](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/central-processing-unit-cpu)
+### [Central Processing Unit (CPU)](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/central-processing-unit-cpu)
 
 The CPU is the brain of a computer, containing all the circuitry needed to process input, store data, and output results.
 The CPU is constantly following instructions of computer programs that tell it which data to process and how to process it. Without a CPU, we could not run programs on a computer.
@@ -63,7 +63,7 @@ We can visualize the layers of the CPU chip:
 Some of those layers are physical devices, like the chip and transistors, and some of those layers are abstractions, like logic circuits and gates.
 It's impressive that we can put together seemingly simple devices like logic gates to create CPUs that power complex devices like our phones, computers, and even self-driving cars.
 
-* [Computer memory](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-memory)
+### [Computer memory](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-memory)
 
 When input devices send binary data to a CPU, it immediately stores that data in memory to make it easier to process.
 Let's say we ask a computer to add 2 + 4. Here's what it will do:
@@ -88,7 +88,7 @@ My own MacBookPro has 16 GB of RAM, which is more than enough for my needs:
 This type of memory, also called main memory or RAM (Random Access Memory), is only used for temporary storage of data. When you restart a computer, it typically wipes the memory entirely. Memory wouldn't be a good place to store data for later, like files and programs.
 Computers store long-term data in a different type of memory: external memory or secondary storage, like a hard drive or USB drive. We'll learn about that next.
 
-* [Secondary memory](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-secondary-memory)
+### [Secondary memory](https://www.khanacademy.org/computing/computers-and-internet/xcae6f4a7ff015e7d:computers/xcae6f4a7ff015e7d:computer-components/a/computer-secondary-memory)
 
 When computers need to store data for long-term retrieval, they use secondary memory, also known as auxiliary storage or external memory.
 
