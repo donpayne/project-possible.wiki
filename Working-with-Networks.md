@@ -39,9 +39,9 @@ This screenshot shows how to find the MAC address of a Windows-based machine usi
 
 Method 1: Using the command prompt
 
->     Type cmd or [command prompt](https://www.techtarget.com/whatis/definition/command-prompt) in the search box of the taskbar. For older versions of Windows, right-click on the Start button, and select command prompt from the menu.
->     Once inside the command prompt, type ipconfig/all, and hit Enter. This displays the network.
->     Scroll down to the network adapter, and look for a value description of the Physical Address field, which is the MAC address of the device.
+1. Type cmd or [command prompt](https://www.techtarget.com/whatis/definition/command-prompt) in the search box of the taskbar. For older versions of Windows, right-click on the Start button, and select command prompt from the menu.
+1. Once inside the command prompt, type ipconfig/all, and hit Enter. This displays the network.
+1. Scroll down to the network adapter, and look for a value description of the Physical Address field, which is the MAC address of the device.
 
 Method 2: Without using the command prompt
 
