@@ -179,27 +179,27 @@ The following is a list of differences between IPv4 and IPv6:
 * IPv4 supports [Variable Length Subnet Mask](https://www.techtarget.com/searchnetworking/definition/variable-length-subnet-mask), but IPv6 doesn't.
 * When mapping to [media access control addresses](https://www.techtarget.com/searchnetworking/definition/MAC-address), IPv4 uses the [Address Resolution Protocol](https://www.techtarget.com/searchnetworking/definition/Address-Resolution-Protocol-ARP). IPv6 uses the Neighbor Discovery Protocol, which uses stateless auto-configuration and address resolution.
 
-**Types of IP addresses**
+### Types of IP addresses
 
 Here is a list of the five most common types of IP addresses:
 
-### Private IP addresses
+**1. Private IP addresses**
 
 Each device connected to a home network or a private network carries a [private IP address](https://www.techtarget.com/whatis/definition/private-IP-address). Private IP addresses are non-internet facing and are only used on an internal network. Devices with private IP addresses might include computers, tablets, smartphones, [Bluetooth](https://www.techtarget.com/searchmobilecomputing/definition/Bluetooth) devices, smart TVs and printers. With the increasing popularity of [internet of things](https://www.techtarget.com/iotagenda/definition/Internet-of-Things-IoT) products, the use of private IP addressing is likely to keep growing.
 
-### Public IP addresses
+**2. Public IP addresses**
 
 An ISP assigns these addresses, which enable a router to communicate with the internet or an outside network. Public IP addresses cover the entire network, meaning multiple devices sharing the same internet connection will also share the same public IP address.
 
-### Dynamic IP addresses
+**3. Dynamic IP addresses**
 
 These IP addresses are constantly changing and a new [dynamic IP address](https://www.techtarget.com/whatis/definition/dynamic-IP-address) is assigned to a device every time it connects to the internet. ISPs buy large pools of IP addresses to assign to their customers automatically. They revolve and reuse these addresses between different customers to generate cost savings and to provide easier network management. A dynamic IP address also offers security benefits, as it's harder for cybercriminals to hack into a network interface if its IP is constantly changing.
 
-### Static IP addresses
+**4. Static IP addresses**
 
 Unlike dynamic IP addresses, [static IP addresses](https://www.techtarget.com/whatis/definition/static-IP-address) never change once they're assigned by the network. While most internet users and businesses don't require static IP addresses, they're a requirement for businesses that wish to host their own web servers. A static IP address ensures that all websites and email addresses associated with a certain web server will always have a consistent IP address so it can be reached on the internet.
 
-### Website IP addresses
+**5. Website IP addresses**
 
 These are IP addresses for website owners who don't host their websites on their own servers but rely on a hosting company to do so. Website IP addresses are composed of the following two types:
 
