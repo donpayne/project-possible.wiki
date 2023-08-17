@@ -45,80 +45,80 @@ Method 1: Using the command prompt
 
 Method 2: Without using the command prompt
 
->     Search and click on View network status and tasks in the taskbar, or search and navigate to Control Panel > Network and Internet > Network and Sharing Center.
->     Right-click the network device whose MAC address needs to be viewed, and click on Properties.
->     Look for the MAC address listed there.
+1. Search and click on View network status and tasks in the taskbar, or search and navigate to Control Panel > Network and Internet > Network and Sharing Center.
+1. Right-click the network device whose MAC address needs to be viewed, and click on Properties.
+1. Look for the MAC address listed there.
 
 Mac
 
->     Click on the Apple icon in the top-left corner of the screen, and select System Preferences.
->     Select Network.
->     Select from the list the interface that needs to be used, and click on Advanced.
->     Click on the Hardware tab, and find the listed MAC address.
+1. Click on the Apple icon in the top-left corner of the screen, and select System Preferences.
+1. Select Network.
+1. Select from the list the interface that needs to be used, and click on Advanced.
+1. Click on the Hardware tab, and find the listed MAC address.
 
 Linux
 
->     Log in as a [superuser](https://www.techtarget.com/searchcio/definition/power-user) or with appropriate permissions.
->     Open a terminal or console window.
->     Type ifconfig.
->     The MAC address is listed as HWaddr in a format similar to 12:34:56:78:AB.
+1. Log in as a [superuser](https://www.techtarget.com/searchcio/definition/power-user) or with appropriate permissions.
+1. Open a terminal or console window.
+1. Type ifconfig.
+1. The MAC address is listed as HWaddr in a format similar to 12:34:56:78:AB.
 
 iPhone
 
->     Go to the Settings app.
->     Select General, and click on About.
->     The wireless MAC address is listed next to the Wi-Fi Address.
+1. Go to the Settings app.
+1. Select General, and click on About.
+1. The wireless MAC address is listed next to the Wi-Fi Address.
 
 Android
 
 The specific instructions for finding the MAC address of an Android device might vary by manufacturer, but the following are general steps:
 
->     Open the Settings app.
->     Select About Phone/Tablet > Status.
->     The MAC address appears under Wi-Fi MAC address.
+1. Open the Settings app.
+1. Select About Phone/Tablet > Status.
+1. The MAC address appears under Wi-Fi MAC address.
 
 PlayStation
 
 For PlayStation 3
 
->     Access the PlayStation 3 main menu, and select Settings > System Settings > System Information.
->     The wireless and wired MAC address should be listed on the screen.
+1. Access the PlayStation 3 main menu, and select Settings > System Settings > System Information.
+1. The wireless and wired MAC address should be listed on the screen.
 
 For PlayStation 4
 
->     Go to the PlayStation 4 main menu, and select Settings > System > System Information.
->     The wired address appears next to MAC Address (LAN Cable). The wireless MAC address appears next to MAC Address (Wi-Fi).
+1. Go to the PlayStation 4 main menu, and select Settings > System > System Information.
+1. The wired address appears next to MAC Address (LAN Cable). The wireless MAC address appears next to MAC Address (Wi-Fi).
 
 For PlayStation 5
 
->     From the home screen, select the settings or the gear icon in the upper right.
->     Select System.
->     Select Console Information.
->     The MAC address (Wi-Fi) displays at the bottom of the list.
+1. From the home screen, select the settings or the gear icon in the upper right.
+1. Select System.
+1. Select Console Information.
+1. The MAC address (Wi-Fi) displays at the bottom of the list.
 
 Xbox
 
 For Xbox 360
 
->     Access the Xbox 360 main menu, and go to My Xbox > System Settings > Network Settings > Configure Network.
->     Select the Additional Settings tab and then Alternate Mac Address.
->     Find the wired and wireless MAC addresses at the bottom of this screen.
+1. Access the Xbox 360 main menu, and go to My Xbox > System Settings > Network Settings > Configure Network.
+1. Select the Additional Settings tab and then Alternate Mac Address.
+1. Find the wired and wireless MAC addresses at the bottom of this screen.
 
 For Xbox One
 
 Use the following directions if Xbox One has been previously set up:
 
->     From the Xbox One home screen, select Settings.
->     Under the Console tab, select Network.
->     Click Advanced Settings to access the wired and wireless MAC addresses.
+1. From the Xbox One home screen, select Settings.
+1. Under the Console tab, select Network.
+1. Click Advanced Settings to access the wired and wireless MAC addresses.
 
 Types of MAC addresses
 
 There are three types of MAC addresses:
 
->     Unicast MAC address. A unicast address is attached to a specific NIC on the local network. Therefore, this address is only used when a frame is sent from a single transmitting device to a single destination device.
->     Multicast MAC address. A source device can transmit a data frame to multiple devices by using a [multicast](https://www.techtarget.com/searchnetworking/definition/multicast) A multicast group [IP address](https://www.techtarget.com/whatis/definition/IP-address-Internet-Protocol-Address) is assigned to devices belonging to the multicast group.
->     Broadcast MAC address. This address represents every device on a given network. The purpose of a broadcast domain is to enable a source device to send data to every device on the network by using the broadcast address as the destination's MAC address.
+* Unicast MAC address. A unicast address is attached to a specific NIC on the local network. Therefore, this address is only used when a frame is sent from a single transmitting device to a single destination device.
+* Multicast MAC address. A source device can transmit a data frame to multiple devices by using a [multicast](https://www.techtarget.com/searchnetworking/definition/multicast) A multicast group [IP address](https://www.techtarget.com/whatis/definition/IP-address-Internet-Protocol-Address) is assigned to devices belonging to the multicast group.
+* Broadcast MAC address. This address represents every device on a given network. The purpose of a broadcast domain is to enable a source device to send data to every device on the network by using the broadcast address as the destination's MAC address.
 
 What is the difference between a MAC address vs. IP address?
 
